@@ -8,8 +8,6 @@ I'm **Ahad**, an AI engineer at **Capgemini** in Bengaluru. I build search syste
 
 [**Noah**](https://noah.ahad.works) is an interview coach and study space. You can practice an answer, work through a dataset, or turn a study session into a slide deck. It's currently invite-only.
 
-One detail I care about is what happens when your connection drops mid-answer. When the browser reconnects, it sends the last event ID it saw. Noah replays the missing part of the answer.
-
 ## A few things you can try
 
 - [**Docsmelt**](https://docsmelt.vercel.app) converts documents to Markdown in your browser. The files stay on your machine. [Source](https://github.com/ahadkhan9/docsmelt)
