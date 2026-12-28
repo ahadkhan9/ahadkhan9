@@ -1,24 +1,32 @@
-# Ahad Khan
+![Ahad Khan — the Purple Line passing Vidhana Soudha at dusk in Bengaluru](assets/bengaluru.svg)
 
-**AI Engineer @ Capgemini** in Bengaluru. I build multi-agent workflows, MCP tool servers, and hybrid RAG backends on GCP and Azure. B.Tech IT, GL Bajaj Institute.
+I'm **Ahad**, an AI engineer at **Capgemini** in Bengaluru. I build search systems and tools that let AI agents work with documents, data, and each other.
 
-## Current Project
+[Website](https://www.ahad.works) · [LinkedIn](https://www.linkedin.com/in/ahadkhan9) · [Email](mailto:ahadkhan5547@gmail.com)
 
-- **[Noah](https://noah.ahad.works)** — invite-gated AI interview coach and study studio. FastAPI backend split into 9 bounded contexts (pure dataclass domain models, transactional outbox, `import-linter` / `pyright` / Ruff checks), `DeepAgents` + `LangGraph` resumable SSE runs with `Last-Event-ID` replay, `DuckDB` dataset querying, generated PDF/DOCX/PPTX/XLSX artifacts (`Typst`, `python-docx`, `python-pptx`, `openpyxl`) with a separate LibreOffice/Poppler preview runner, and a `Next.js 16` frontend on Cloud Run (`asia-southeast1`), Firestore Native, GCS, and OpenTofu.
+## What I'm building
 
-## Open Source & Research
+[**Noah**](https://noah.ahad.works) is an interview coach and study space. You can practice an answer, work through a dataset, or turn a study session into a slide deck. It's currently invite-only.
 
-- **[MiA-RAG](https://github.com/ahadkhan9/MiA-RAG)** — local reproduction of Mindscape-Aware RAG ([arXiv:2512.17220](https://arxiv.org/abs/2512.17220)) using `INT4`-quantized `LoRA` embeddings (`MiA-Emb-8B`), `Qwen2.5-14B` via `Ollama`, and 3-channel `ChromaDB + BM25 + RRF` retrieval (+25% on NarrativeQA).
-- **[first-principles-guide](https://github.com/ahadkhan9/first-principles-guide)** & **[first-principles-handbook](https://github.com/ahadkhan9/first-principles-handbook)** — zero-dependency agent skill and 26-guide curriculum spec for single-file HTML technical guides with static SVG diagrams.
-- **[docsmelt](https://github.com/ahadkhan9/docsmelt)** ([docsmelt.vercel.app](https://docsmelt.vercel.app)) — client-side document-to-Markdown converter running in-browser via WebAssembly with no server uploads.
-- **[ai-agents-in-depth-graph](https://github.com/ahadkhan9/ai-agents-in-depth-graph)** — interactive knowledge graph of 1,175 concepts and 1,545 typed relationships across agentic architectures.
-- **[workspace-mirror-skill](https://github.com/ahadkhan9/workspace-mirror-skill)** — local SQLite/JSONL session mirror and offline HTML viewer for Google Antigravity IDE.
-- **[document-intelligence-rag](https://github.com/ahadkhan9/document-intelligence-rag)** & **[hf-models](https://github.com/ahadkhan9/hf-models)** — Azure AI Search hybrid retrieval reference pipeline and quantized GGUF weights.
+One detail I care about is what happens when your connection drops mid-answer. When the browser reconnects, it sends the last event ID it saw. Noah replays the missing part of the answer.
 
-## Core Stack
+## A few things you can try
 
-`Python · FastAPI · Next.js 16 · Google ADK · DeepAgents · LangGraph · AutoGen · MCP · DuckDB · PostgreSQL (pgvector) · Vertex AI Search · Azure AI Search · Firestore · Cloud Run · GCP · Azure · OpenTofu / Terraform · Docker · DeepEval / RAGAS · OpenTelemetry`
+- [**Docsmelt**](https://docsmelt.vercel.app) converts documents to Markdown in your browser. The files stay on your machine. [Source](https://github.com/ahadkhan9/docsmelt)
+- [**AI Agents in Depth**](https://github.com/ahadkhan9/ai-agents-in-depth-graph) is a map of 1,175 concepts. Pick one and follow the connections instead of reading a glossary in order.
+- [**First Principles Guide**](https://github.com/ahadkhan9/first-principles-guide) turns a technical topic into a single HTML file with diagrams you can open offline. Here's the [26-guide curriculum](https://github.com/ahadkhan9/first-principles-handbook).
 
-## Links
+## On the research side
 
-[ahad.works](https://www.ahad.works) · [noah.ahad.works](https://noah.ahad.works) · [LinkedIn](https://www.linkedin.com/in/ahadkhan9) · ahadkhan5547@gmail.com
+[**MiA-RAG**](https://github.com/ahadkhan9/MiA-RAG) is my local reproduction of [Mindscape-Aware RAG](https://arxiv.org/abs/2512.17220). I used a quantized embedding model and combined three retrieval channels to test how well the system answers questions about long stories.
+
+<details>
+<summary>More code and tools</summary>
+
+- [Workspace Mirror](https://github.com/ahadkhan9/workspace-mirror-skill) — Browse Antigravity sessions offline with a local SQLite mirror.
+- [Document Intelligence RAG](https://github.com/ahadkhan9/document-intelligence-rag) — Combine keyword and vector search with Azure AI Search.
+- [Model weights](https://github.com/ahadkhan9/hf-models) — Quantized GGUF models for local inference.
+
+I work mostly in Python and FastAPI, with LangGraph for agent workflows, MCP for tools, DuckDB and PostgreSQL for data, and Next.js for the interface. I deploy on GCP and Azure.
+
+</details>
