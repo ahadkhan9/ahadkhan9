@@ -1,4 +1,8 @@
-![Ahad Khan — the Purple Line passing Vidhana Soudha at dusk in Bengaluru](assets/bengaluru.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/latent-space-atlas-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/latent-space-atlas-light.svg">
+  <img alt="Ahad Khan — AI Engineer · Latent Space Atlas" src="./assets/latent-space-atlas-dark.svg">
+</picture>
 
 I'm **Ahad**, an AI engineer at **Capgemini** in Bengaluru. I build search systems and tools that let AI agents work with documents, data, and each other.
 
