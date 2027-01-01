@@ -26,8 +26,6 @@ I'm **Ahad**, an AI engineer at **Capgemini** in Bengaluru. I build search syste
 <summary>More code and tools</summary>
 
 - [Workspace Mirror](https://github.com/ahadkhan9/workspace-mirror-skill) — Browse Antigravity sessions offline with a local SQLite mirror.
-- [Document Intelligence RAG](https://github.com/ahadkhan9/document-intelligence-rag) — Combine keyword and vector search with Azure AI Search.
-- [Model weights](https://github.com/ahadkhan9/hf-models) — Quantized GGUF models for local inference.
 
 I work mostly in Python and FastAPI, with LangGraph for agent workflows, MCP for tools, DuckDB and PostgreSQL for data, and Next.js for the interface. I deploy on GCP and Azure.
 
